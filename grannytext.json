@@ -1,0 +1,53 @@
+{
+    "responses": [
+        {
+            "games": ["Pizza Tower"],
+            "response": "I'm going to go ahead and talk about something that I've been telling others who know about this place of worship that you did this. Well, we're down from your pizzeria, and we're down from this tower. There are customers, and they want to see one of these things. So I got a friend, he went down one of the floors and this guy came up next to me, and the idea was, why is it that when you're in the upper part of the tower there is this Pizzaface character, then there's a man from your previous life leading the way? There's a pizza in your tower with all this information."
+        },
+
+        {
+            "games": ["Super Mario World", "Super Mario 64", "SMW: Spicy Mycena Waffles", "SM64: Spicy Mycena 64"],
+            "response": "Everyone knows Mario is cool as fuck. But who knows what he's thinking? Who knows why he crushes turtles? And why do we think about him as fondly as we think of the mystical (nonexistent?) Dr Pepper? Perchance. I believe it was Kant who said \"Experience without theory is blind, but theory without experience is mere intellectual play.\" Mario exhibits experience by crushing turts all day, but he exhibits theory by stating \"Lets-a go!\" Keep it up, baby!"
+        },
+
+        {
+            "games": ["Super Mario 64", "Spicy Mycena 64"],
+            "response": "I'm the Big Bob-omb, lord of all blasting matter, king of ka-booms the world over! How dare you scale my mountain? By what right do you set foot on my imperial mountaintop? You may have eluded my guards, but you'll never escape my grasp... and you'll never take away my Power Star. I hereby challenge you, Mario! If you want the Star I hold, you must prove yourself in battle. Can you pick me up from the back and hurl me to this royal turf? I think that you cannot!"
+        },
+
+        {
+            "games": ["Super Mario 64", "Spicy Mycena 64"],
+            "response": "Am I glad to see you! The Princess...and I...and, well, everybody...we're all trapped inside the castle walls. Bowser has stolen the castle's Stars, and he's using their power to create his own world in the paintings and walls. Please recover the Power Stars! As you find them, you can use their power to open the doors that Bowser has sealed. There are four rooms on the first floor. Start in the one with the painting of Bob-omb inside. It's the only room that Bowser hasn't sealed. When you collect eight Power Stars, you'll be able to open the door with the big star. The Princess must be inside!"
+        },
+
+        {
+            "games": ["EarthBound"],
+            "response": "Hey! L-L-Listen to what I've got to say! When I took Picky to the place where the meteorite landed... Oh! Good evening ma'am. You're looking lovely as usual. *snicker* Anyway, as I was saying, the police that were guarding the meteorite landing left suddenly to deal with the Sharks. You know the Sharks, they're the local ruffians, and they were really going wild. Suddenly, I noticed that Picky was gone. I blame the cops... it certainly wasn't my fault at all. When my dad gets back, I know I'm gonna get it... You're my bestest friend. Won't YOU help me find Picky?"
+        },
+
+        {
+            "games": ["Super Metroid", "Super Metroid Map Rando"],
+            "response": "I first battled the Metroids on Planet Zebes. It was there that I foiled the plans of the Space Pirate Leader Mother Brain to use the creatures to attack Galactic Civilization... I next fought the Metroids on their homeworld, SR388. I completely eradicated them except for a larva, which after hatching followed me like a confused child... I personally delivered it to the Galactic Research Station at Ceres so scientists could study its energy producing qualities... The scientists' findings were astounding! They discovered that the powers of the Metroid might be harnessed for the good of civilization!"
+        },
+
+        {
+            "games": ["VVVVVV"],
+            "response": "Captain! You're ok! Something has gone horribly wrong with the ship's teleporter! I think everyone has been teleported away randomly! They could be anywhere! I'm on the ship - it's damaged badly, but it's still intact! Where are you, Captain? There seems to be some sort of interference in this dimension... I'm broadcasting the coordinates of the ship to you now. I can't teleport you back, but... If YOU can find a teleporter anywhere nearby, you should be able to teleport back to me! Good luck, Captain! I'll keep trying to find the rest of the crew..."
+        },
+
+        {
+            "games": ["DELTARUNE"],
+            "response": "For millenia, LIGHT and DARK have lived in balance, bringing peace to the WORLD. But if this harmony were to shatter... A terrible calamity would occur. The sky will run black with terror and the land will crack with fear. Then, her heart pounding... The EARTH will draw her final breath. Only then, shining with hope... Three HEROES appear at WORLDS' edge. A HUMAN, A MONSTER, And a PRINCE FROM THE DARK. Only they can seal the fountains and banish the ANGEL'S HEAVEN. Only then will balance be restored, and the WORLD saved from destruction."
+        },
+
+        {
+            "games": ["Balatro"],
+            "response": "Hello there! My name is Jimbo, I'm here to help you learn how to play! Your goal is to earn Chips to defeat the enemy Blind. This here is a Small Blind, you only need to score 300 Chips to beat it. Select the Small Blind to start the round! You earn chips by playing Poker hands. Each Poker hand earns a base amount of Chips multiplied by some Mult. See your Poker hands in the Run Info area, along with other info about your current run. Cards also earn you some Chips, hover over to see! Now select up to 5 cards to play and press 'Play Hand'."
+        },
+
+        {
+            "games": ["The Binding of Isaac: Repentance"],
+            "response": "Isaac and his mother lived alone in a small house on a hill. Isaac kept to himself, drawing pictures and playing with his toys as his mom watched Christian broadcasts on the television. Life was simple, and they were both happy. That was, until the day Isaac's mom heard a voice from above. “Your son has become corrupted by sin. He needs to be saved.” “I will do my best to save him, my Lord,” Isaac's mother replied, rushing into Isaac's room, removing all that was evil from his life. Again the voice called to her..."
+        }
+    ]
+}
