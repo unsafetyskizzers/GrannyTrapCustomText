@@ -7,7 +7,7 @@
 
         {
             "games": ["Super Mario World", "Super Mario 64", "SMW: Spicy Mycena Waffles", "SM64: Spicy Mycena 64"],
-            "response": "Everyone knows Mario is cool as fuck. But who knows what he's thinking? Who knows why he crushes turtles? And why do we think about him as fondly as we think of the mystical (nonexistent?) Dr Pepper? Perchance. I believe it was Kant who said \"Experience without theory is blind, but theory without experience is mere intellectual play.\" Mario exhibits experience by crushing turts all day, but he exhibits theory by stating \"Lets-a go!\" Keep it up, baby!"
+            "response": "Everyone knows Mario is cool as fuck. But who knows what he's thinking? Who knows why he crushes turtles? And why do we think about him as fondly as we think of the mystical (nonexistent?) Dr Pepper? Perchance. I believe it was Kant who said 'Experience without theory is blind, but theory without experience is mere intellectual play.' Mario exhibits experience by crushing turts all day, but he exhibits theory by stating 'Lets-a go!' Keep it up, baby! When Mario leaves his place of safety to stomp a turty, he knows that he may Die. And yet, for a man who can purchase lives with money, a life becomes a mere store of value."
         },
 
         {
@@ -22,7 +22,7 @@
 
         {
             "games": ["EarthBound"],
-            "response": "Hey! L-L-Listen to what I've got to say! When I took Picky to the place where the meteorite landed... Oh! Good evening ma'am. You're looking lovely as usual. *snicker* Anyway, as I was saying, the police that were guarding the meteorite landing left suddenly to deal with the Sharks. You know the Sharks, they're the local ruffians, and they were really going wild. Suddenly, I noticed that Picky was gone. I blame the cops... it certainly wasn't my fault at all. When my dad gets back, I know I'm gonna get it... You're my bestest friend. Won't YOU help me find Picky?"
+            "response": "Hey! L-L-Listen to what I've got to say! When I took Picky to the place where the meteorite landed... Oh! Good evening ma'am. You're looking lovely as usual. -snicker- Anyway, as I was saying, the police that were guarding the meteorite landing left suddenly to deal with the Sharks. You know the Sharks, they're the local ruffians, and they were really going wild. Suddenly, I noticed that Picky was gone. I blame the cops... it certainly wasn't my fault at all. When my dad gets back, I know I'm gonna get it... You're my bestest friend. Won't YOU help me find Picky?"
         },
 
         {
@@ -42,12 +42,12 @@
 
         {
             "games": ["Balatro"],
-            "response": "Hello there! My name is Jimbo, I'm here to help you learn how to play! Your goal is to earn Chips to defeat the enemy Blind. This here is a Small Blind, you only need to score 300 Chips to beat it. Select the Small Blind to start the round! You earn chips by playing Poker hands. Each Poker hand earns a base amount of Chips multiplied by some Mult. See your Poker hands in the Run Info area, along with other info about your current run. Cards also earn you some Chips, hover over to see! Now select up to 5 cards to play and press 'Play Hand'."
+            "response": "Hello there! My name is Jimbo, I'm here to help you learn how to play! Your goal is to earn Chips to defeat the enemy Blind. This here is a Small Blind, you only need to score 300 Chips to beat it. Select the Small Blind to start the round! You earn chips by playing Poker hands. Each Poker hand earns a base amount of Chips multiplied by some Mult. See your Poker hands in the Run Info area, along with other info about your current run. Cards also earn you some Chips, hover over to see! Now select up to 5 cards to play and press 'Play Hand'. You can also 'Discard' up to 5 selected cards to try and make even stronger hands."
         },
 
         {
             "games": ["The Binding of Isaac: Repentance"],
-            "response": "Isaac and his mother lived alone in a small house on a hill. Isaac kept to himself, drawing pictures and playing with his toys as his mom watched Christian broadcasts on the television. Life was simple, and they were both happy. That was, until the day Isaac's mom heard a voice from above. “Your son has become corrupted by sin. He needs to be saved.” “I will do my best to save him, my Lord,” Isaac's mother replied, rushing into Isaac's room, removing all that was evil from his life. Again the voice called to her..."
+            "response": "Isaac and his mother lived alone in a small house on a hill. Isaac kept to himself, drawing pictures and playing with his toys as his mom watched Christian broadcasts on the television. Life was simple, and they were both happy. That was, until the day Isaac's mom heard a voice from above. 'Your son has become corrupted by sin. He needs to be saved.' “I will do my best to save him, my Lord,” Isaac's mother replied, rushing into Isaac's room, removing all that was evil from his life. Again the voice called to her. 'You've done as I've asked, but I still question your devotion to Me. To prove your faith, I will ask one more thing of you.'"
         }
     ]
 }
