@@ -1,6 +1,6 @@
 ## What is this?
 
-The `grannytext.json` file in this repo supplies the custom text for the Granny Trap in Pizza Tower Archipelago. The Granny Trap shows a text box that covers the whole screen for a few seconds. If the name of the game that sent the Granny Trap to a Pizza Tower slot matches a game specified in this file, it will show one of the custom text lines in the text box instead of the default.
+The `grannytext.json` file in this repo supplies the custom text for the Granny Trap in [Pizza Tower Archipelago](https://github.com/unsafetyskizzers/Archipelago/tree/pizza_ap). The Granny Trap shows a text box that covers the whole screen for a few seconds. If the name of the game that sent the Granny Trap to a Pizza Tower slot matches a game specified in this file, it will show one of the custom text lines in the text box instead of the default.
 
 ## Format
 
