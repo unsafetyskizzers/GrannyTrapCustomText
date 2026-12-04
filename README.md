@@ -21,6 +21,13 @@ Please choose text that is long enough to cover most of the screen, but not so l
 
 The characters in the tutorial font (the font that Granny Traps use) contains the characters `ABCDEFGHIJKLMNÑOPQRSTUVWXYZabcdefghijklmnñopqrstuvwxyz!¡,.:0123456789'"?¿-áäãàâæéèêëíìîïóöõôòúùûüÿŸÁÄÃÀÂÉÈÊËÍÌÎÏÓÖÕÔÒÚÙÛÜÇçœß;«»+()#$&*`. Any characters not present here will not render in a Granny Trap. Please consider modifying your custom text to ensure all characters will render.
 
+Other things to consider:
+- Make sure you're escaping your double quotes. All that means is putting a backslash `\` before every double quote that you want to show up in your text.
+- Some common characters not included in the font: `/`, `@`, `<`, `>`, `%`, `^`
+- The newline character `\n` doesn't work, so don't even try.
+- Square brackets won't show up as square brackets and are instead reserved for rendering input icons. You can use the icons if you feel like you need them for your text, but you probably don't.
+- Curly brackets will freeze the whole game. Don't use them.
+
 ## Submitting
 
 To make a submission, create a fork of this repository, write your additions there, and then make a pull request on the main repository to merge your fork. We'll look it over and approve or reject it based on whether we think it's a good fit. We're looking for text that fits whatever game you're submitting, such as dialog excerpts or in-jokes.
