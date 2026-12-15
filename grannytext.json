@@ -48,6 +48,11 @@
         {
             "games": ["The Binding of Isaac: Repentance"],
             "response": "Isaac and his mother lived alone in a small house on a hill. Isaac kept to himself, drawing pictures and playing with his toys as his mom watched Christian broadcasts on the television. Life was simple, and they were both happy. That was, until the day Isaac's mom heard a voice from above. \"Your son has become corrupted by sin. He needs to be saved.\" \"I will do my best to save him, my Lord,\" Isaac's mother replied, rushing into Isaac's room, removing all that was evil from his life. Again the voice called to her. \"You've done as I've asked, but I still question your devotion to Me. To prove your faith, I will ask one more thing of you.\""
+        },
+
+        {
+            "games": ["Cave Story"],
+            "response": "Who are you? I've never seen you around here before, child. Oh, oh! That's my doggy! You've returned him to me. That was very nice of you. What??? The red flower? Oh, it's you, Balrog. You look good. How's my stupid daughter been lately? Are you two still trying to do that... Huh... I have no idea what you're talking about, Balrog. A new master... It must be another idiot at it yet again. About my dogs... I have four more still. My little pups... But these legs of mine are so very weak. Sorry for the inconvenience, but would you mind finding the rest of my dogs for me?"
         }
     ]
 }
